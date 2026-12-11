@@ -17,7 +17,7 @@
 I turn real-world problems into mathematical models, and I use code to test whether those models hold up.
 
 - 🎓 Computer Science student at **FIAP**
-- 📐 Completed the full **Kumon Mathematics Program**, with **18 advanced-performance awards**
+- 📐 Completed the full **Kumon Mathematics Program**, with **15 advanced-performance awards**
 - 🧮 Studied so far: Calculus I & II, Linear Algebra, Analytic Geometry, Trigonometry, Probability
 - 🎯 Looking for **internships or undergraduate research** in Data Science, Mathematical Modeling, Biostatistics or Quantitative Analysis
 
