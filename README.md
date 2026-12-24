@@ -56,11 +56,11 @@ Turns checkbox-based medical records into vectors and compares patient patterns 
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL">
   <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black" alt="Power BI">
   <img src="https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoColor=white" alt="LaTeX">
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white" alt="Jupyter">
   <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git">
 </p>
 
-**Currently learning:** NumPy for linear algebra · Statistical inference · Machine Learning foundations · Mathematical Modeling
+**Currently deepening:** NumPy for linear algebra · Statistical inference · Machine Learning foundations · Mathematical Modeling  
+**Next on my list:** R · Cloud (AWS, Azure) · MLOps · A/B testing & experimentation
 
 ---
 
