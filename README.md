@@ -1,7 +1,7 @@
 <h1 align="center">Joaquim Pereira Lima</h1>
 
 <p align="center">
-  <b>Computer Science Student @ FIAP · Applied Mathematics · Mathematical Modeling · Data Science</b>
+  <b>Computer Science Student @ FIAP · Data Science & Machine Learning · Python & SQL · Applied Mathematics</b>
 </p>
 
 <p align="center">
@@ -14,12 +14,13 @@
 
 ### About me
 
-I turn real-world problems into mathematical models, and I use code to test whether those models hold up.
+I combine mathematics with Python and SQL to turn data into models that explain and predict real-world problems.
 
-- 🎓 Computer Science student at **FIAP**
+- 🎓 Computer Science student at **FIAP** (Data Science, AI & Platform Engineering)
 - 📐 Completed the full **Kumon Mathematics Program**, with **15 advanced-performance awards**
-- 🧮 Studied so far: Calculus I & II, Linear Algebra, Analytic Geometry, Trigonometry, Probability
-- 🎯 Looking for **internships or undergraduate research** in Data Science, Mathematical Modeling, Biostatistics or Quantitative Analysis
+- 🧮 Studied so far: Calculus I & II, Linear Algebra, Analytic Geometry, Trigonometry, Probability, Statistics
+- 🗄️ Modeled the MySQL database of a system that went into production in my final technical project
+- 🎯 Looking for **internships or undergraduate research** in Data Science, Machine Learning, Mathematical Modeling or Quantitative Analysis
 
 ---
 
@@ -27,19 +28,21 @@ I turn real-world problems into mathematical models, and I use code to test whet
 
 | Area | Focus |
 |---|---|
-| **Healthcare** | Biostatistics, clinical data, patient similarity models |
-| **Economics & Finance** | Risk, quantitative models |
+| **Data Science & Machine Learning** | Healthcare, Economics and Finance |
+| **Statistics & Experimentation** | Hypothesis testing, A/B tests, biostatistics |
+| **Mathematics of ML & AI** | Linear models, optimization, probability, embeddings |
 | **Operations Research** | Optimization, decision models |
-| **Machine Learning** | Its mathematical foundations: linear models, optimization, probability |
 | **Tech companies** | Applied mathematics behind products and decisions |
 
 ---
 
-### Current project
+### Projects
 
-**[Medical Records Math Modeling](https://github.com/1x-joka/medical-records-math-modeling)** *(in progress)*
+**Brazil Fuel Prices Analysis** *(in progress)*
+Millions of public fuel price records from Brazil's ANP: cleaning with Pandas, a PostgreSQL database and a statistical analysis where each mean has a reason (arithmetic, harmonic, geometric, weighted).
 
-Converts handwritten, checkbox-based medical records into vectors and matrices, then uses analytic geometry (distances and regions in $\mathbb{R}^n$) to compare new patients against a historical base. The model is formalized in LaTeX, with Python as a proof of concept. All data is synthetic.
+**[Medical Records Math Modeling](https://github.com/1x-joka/medical-records-math-modeling)** *(coming next)*
+Turns checkbox-based medical records into vectors and compares patient patterns with distances and regions in $\mathbb{R}^n$. Formal model in LaTeX, Python proof of concept, synthetic data only.
 
 ---
 
@@ -47,14 +50,17 @@ Converts handwritten, checkbox-based medical records into vectors and matrices, 
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas">
   <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy">
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white" alt="SQL">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL">
+  <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black" alt="Power BI">
   <img src="https://img.shields.io/badge/LaTeX-008080?style=flat&logo=latex&logoColor=white" alt="LaTeX">
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white" alt="Jupyter">
   <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git">
 </p>
 
-**Currently learning:** R · Julia · Statistics · Linear models for Machine Learning
+**Currently learning:** NumPy for linear algebra · Statistical inference · Machine Learning foundations · Mathematical Modeling
 
 ---
 
